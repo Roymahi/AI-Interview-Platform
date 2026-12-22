@@ -1,6 +1,6 @@
 # 🚀 AI Interview Platform
 
-![Project Banner](https://user-images.githubusercontent.com/your-image-link/banner.png)  
+![Project Banner](static/images/logo.png)
 _An Intelligent AI-powered Interview Preparation Platform_
 
 ---
@@ -9,7 +9,7 @@ _An Intelligent AI-powered Interview Preparation Platform_
 
 **AI Interview Platform** is a modern web-based application designed to streamline and enhance the interview preparation experience using Artificial Intelligence. It enables users to practice technical and behavioral questions tailored to specific job roles, receive AI-generated questions, automatic and manual evaluation, and provide meaningful feedback — all in one intuitive platform.
 
-This project is developed as a **group effort** by 4 passionate interns under the leadership of Rohit Kumar during the internship at **YSM Info Solution**.
+This project is developed as a **group effort** by 4 passionate interns under the leadership of Roy Mahi during the internship at **YSM Info Solution**.
 
 ---
 
@@ -51,6 +51,6 @@ This project is developed as a **group effort** by 4 passionate interns under th
 1. **Clone the repo**
 
    ```bash
-   git clone https://github.com/yourusername/ai-interview-platform.git
-   cd ai-interview-platform
+   git clone git clone https://github.com/Roymahi/AI-Interview-Platform.git
+cd AI-Interview-Platform
    ```
