@@ -39,9 +39,9 @@ This project is developed as a **group effort** by 4 passionate interns under th
 
 | Name                     | Role                                  | Responsibilities                                 |
 | ------------------------ | ------------------------------------- | ------------------------------------------------ |
-| **Rohit Kumar** (Leader) | Project Lead, Backend, AI Integration | Architecture, Flask APIs, OpenAI API Integration |
-| Member 2                 | Frontend Developer                    | UI/UX Design, Responsive Layouts                 |
-| Member 3                 | Database & Admin                      | DB Schema Design, Admin Panel, User Management   |
+| **Roy Mahi** (Leader)    | Project Lead, Backend, AI Integration | Architecture, Flask APIs, OpenAI API Integration |
+| Rohit Kumar              | Frontend Developer                    | UI/UX Design, Responsive Layouts                 |
+| Purvaja Fegade           | Database & Admin                      | DB Schema Design, Admin Panel, User Management   |
 | Member 4                 | Testing & QA                          | Manual & Automated Testing, Bug Tracking         |
 
 ---
@@ -51,6 +51,18 @@ This project is developed as a **group effort** by 4 passionate interns under th
 1. **Clone the repo**
 
    ```bash
-   git clone git clone https://github.com/Roymahi/AI-Interview-Platform.git
+git clone https://github.com/Roymahi/AI-Interview-Platform.git
 cd AI-Interview-Platform
-   ```
+```
+
+2. **Install dependencies**
+
+```bash
+pip install -r requirements.txt
+```
+
+3. **Run the application**
+
+```bash
+python app.py
+```
