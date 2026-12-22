@@ -42,27 +42,24 @@ This project is developed as a **group effort** by 4 passionate interns under th
 | **Roy Mahi** (Leader)    | Project Lead, Backend, AI Integration | Architecture, Flask APIs, OpenAI API Integration |
 | Rohit Kumar              | Frontend Developer                    | UI/UX Design, Responsive Layouts                 |
 | Purvaja Fegade           | Database & Admin                      | DB Schema Design, Admin Panel, User Management   |
-| Member 4                 | Testing & QA                          | Manual & Automated Testing, Bug Tracking         |
+| Pradnya narvade          | Testing & QA                          | Manual & Automated Testing, Bug Tracking         |
 
 ---
 
 ## 🛠️ Installation & Setup
 
 1. **Clone the repo**
-
-   ```bash
+```bash
 git clone https://github.com/Roymahi/AI-Interview-Platform.git
 cd AI-Interview-Platform
 ```
 
 2. **Install dependencies**
-
 ```bash
 pip install -r requirements.txt
 ```
 
 3. **Run the application**
-
 ```bash
 python app.py
 ```
