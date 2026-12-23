@@ -40,9 +40,9 @@ This project is developed as a **group effort** by 4 passionate interns under th
 | Name                     | Role                                  | Responsibilities                                 |
 | ------------------------ | ------------------------------------- | ------------------------------------------------ |
 | **Roy Mahi** (Leader)    | Project Lead, Backend, AI Integration | Architecture, Flask APIs, OpenAI API Integration |
-| Rohit Kumar              | Frontend Developer                    | UI/UX Design, Responsive Layouts                 |
-| Purvaja Fegade           | Database & Admin                      | DB Schema Design, Admin Panel, User Management   |
-| Pradnya narvade          | Testing & QA                          | Manual & Automated Testing, Bug Tracking         |
+| Member 1                 | Frontend Developer                    | UI/UX Design, Responsive Layouts                 |
+| Member 2                 | Database & Admin                      | DB Schema Design, Admin Panel, User Management   |
+| Member 3                 | Testing & QA                          | Manual & Automated Testing, Bug Tracking         |
 
 ---
 
